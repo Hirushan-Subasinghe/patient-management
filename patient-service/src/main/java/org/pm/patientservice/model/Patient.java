@@ -42,18 +42,18 @@ public class Patient {
     }
 
     public LocalDate getBirthDate() {
-        return birthDate;
+        return dateOfBirth;
     }
 
-    public void setBirthDate(LocalDate birthDate) {
-        this.birthDate = birthDate;
+    public void setDateOfBirth(LocalDate birthDate) {
+        this.dateOfBirth = birthDate;
     }
 
-    public String getRegisteredDate() {
+    public LocalDate getRegisteredDate() {
         return registeredDate;
     }
 
-    public void setRegisteredDate(String registeredDate) {
+    public void setRegisteredDate(LocalDate registeredDate) {
         this.registeredDate = registeredDate;
     }
 
@@ -73,9 +73,8 @@ public class Patient {
     private String address;
 
     @NotNull
-    private LocalDate birthDate;
+    private LocalDate dateOfBirth;
 
-    @NotNull
-    private String registeredDate;
+    private LocalDate registeredDate;
 
 }
