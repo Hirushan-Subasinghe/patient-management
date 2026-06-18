@@ -18,9 +18,9 @@ public class PatientService {
 
     public List<PatientResponseDTO> getPatients() {
         List<Patient> patients = patientRepository.findAll();
-        return patients.stream()
-                .map(patient -> new PatientResponseDTO(patient.getId(), patient.getName(), patient.getAge()))
-                .collect(Collectors.toList());
+//        return patients.stream()
+//                .map(patient -> new PatientResponseDTO(patient.getId(), patient.getName(), patient.getEmail(), patient.getAddress(), patient.getBirthDate()))
+//                .collect(Collectors.toList());
     }
 
 }
